@@ -1,0 +1,6 @@
+jupyter
+pandas
+textblob
+spacy
+nltk
+emoji
